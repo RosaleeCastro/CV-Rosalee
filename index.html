@@ -1,286 +1,352 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="es">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="CV web de Rosalee Castro Toribio, estudiante de DAW y desarrolladora web junior."
-    />
-    <title>Rosalee Castro Toribio - CV Web</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:wght@400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <div class="page-shell">
-      <header class="hero">
-        <div class="hero__main">
-          <h1>Rosalee Lisbett Castro Toribio</h1>
-          <p class="contact-line">
-            Valencia, España ·
-            <a
-              href="https://www.linkedin.com/in/rosaleecastrotoribio/"
-              target="_blank"
-              rel="noreferrer"
-            >
-              linkedin
-            </a>
-            · <a href="tel:+34627912021">+34 698 98 02 39</a> ·
-            <a href="mailto:rosalee.castrot@gmail.com"
-              >rosalee.castrot@gmail.com</a
-            >
-            ·
-            <a
-              href="https://github.com/RosaleeCastro"
-              target="_blank"
-              rel="noreferrer"
-            >
-              github
-            </a>
-          </p>
-          <hr />
-          <p class="headline">
-            Desarrolladora web junior en formación, con base en atención al
-            cliente, gestión operativa y resolución de incidencias, orientada a
-            aportar valor en desarrollo front-end, back-end básico y bases de
-            datos.
-          </p>
-          <p class="summary">
-            Actualmente me estoy formando en
-            <strong>JavaScript, HTML, CSS, PHP, MySQL y MongoDB</strong>, con
-            base previa en <strong>Java</strong>. Estoy desarrollando
-            <strong>Ticket Flow</strong>, un mini SaaS de gestión de
-            incidencias, y reforzando conocimientos de
-            <strong
-              >CRUD, autenticación, formularios, consumo de APIs, Git/GitHub y
-              diseño responsive</strong
-            >.
-          </p>
-          <div class="hero__actions no-print">
-            <a
-              class="btn btn--primary"
-              href="Rosalee_Castro_CV_Junior_Web.pdf"
-              download
-              >Descargar CV en PDF</a
-            >
-            <a
-              class="btn btn--ghost"
-              href="https://github.com/RosaleeCastro"
-              target="_blank"
-              rel="noreferrer"
-              >Ver GitHub</a
-            >
-          </div>
-        </div>
-      </header>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Rosalee Lisbett Castro Toribio — Desarrolladora web. WordPress, PHP, JavaScript, React, e-learning. Valencia, España.">
+<meta name="keywords" content="desarrolladora web Valencia, WordPress Elementor Divi, PHP JavaScript React, e-learning plataforma propia, SEO, API REST, MySQL MongoDB, Docker, Node.js">
+<title>Rosalee Lisbett Castro Toribio — CV</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,400&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{font-size:14.5px}
+body{
+  font-family:'DM Sans',sans-serif;
+  background:#fff;
+  color:#1a1a1a;
+  line-height:1.6;
+  max-width:800px;
+  margin:0 auto;
+  padding:60px 72px;
+}
 
-      <main class="grid">
-        <section class="card">
-          <h2>Perfil profesional</h2>
-          <p>
-            Perfil en transición al sector tecnológico con experiencia previa en
-            atención al cliente, gestión, seguimiento y resolución de
-            incidencias. Aporto visión de negocio, comunicación clara y
-            constancia para aprender rápido. Busco una oportunidad junior donde
-            pueda aportar en
-            <strong
-              >front-end, back-end básico, bases de datos y desarrollo de
-              aplicaciones web</strong
-            >.
-          </p>
-        </section>
+/* ── NAME BLOCK ── */
+.name{
+  font-family:'Syne',sans-serif;
+  font-size:30px;
+  font-weight:800;
+  color:#1C2540;
+  letter-spacing:-0.5px;
+  text-align:center;
+  margin-bottom:6px;
+}
+.title-line{
+  text-align:center;
+  font-size:12.5px;
+  color:#E85A3A;
+  font-weight:500;
+  letter-spacing:1.5px;
+  text-transform:uppercase;
+  margin-bottom:10px;
+}
+.contact-line{
+  text-align:center;
+  font-size:12px;
+  color:#555;
+  line-height:1.8;
+}
+.contact-line a{color:#1C2540;text-decoration:none;border-bottom:1px solid #E4E0D8}
+.contact-line a:hover{border-bottom-color:#E85A3A;color:#E85A3A}
+.divider-top{
+  border:none;
+  border-top:2px solid #1C2540;
+  margin:16px 0 0;
+}
 
-        <section class="card">
-          <h2>Stack y Habilidades Técnicas</h2>
-          <div class="chips">
-            <span>HTML5</span>
-            <span>CSS3</span>
-            <span>JavaScript</span>
-            <span>PHP</span>
-            <span>Java</span>
-            <span>MySQL</span>
-            <span>MongoDB</span>
-            <span>SQL</span>
-            <span>React</span>
-            <span>TypeScript</span>
-            <span>Node.js</span>
-            <span>Express.js</span>
-            <span>Git</span>
-            <span>GitHub</span>
-            <span>CRUD</span>
-            <span>APIs REST</span>
-            <span>Responsive Design</span>
-            <span>Autenticación</span>
-            <span>Formularios</span>
-            <span>Docker</span>
-            <span>PostgreSQL</span>
-          </div>
-        </section>
+/* ── SECTIONS ── */
+.section{margin-top:26px}
+.section-title{
+  font-family:'Syne',sans-serif;
+  font-size:11px;
+  font-weight:700;
+  text-transform:uppercase;
+  letter-spacing:2.5px;
+  color:#1C2540;
+  padding-bottom:5px;
+  border-bottom:1.5px solid #E85A3A;
+  margin-bottom:14px;
+}
 
-        <section class="card card--wide">
-          <h2>Proyectos</h2>
+/* ── PROFILE ── */
+.profile-text{
+  font-size:13.5px;
+  color:#333;
+  line-height:1.7;
+}
 
-          <article class="project">
-            <div class="project__header">
-              <h3>Ticket Flow · mini SaaS de gestión de incidencias</h3>
-              <span class="status">En desarrollo</span>
-            </div>
-            <p>
-              Aplicación web para registrar, gestionar y dar seguimiento a
-              tickets o incidencias. Pensado para practicar una arquitectura web
-              completa con separación entre interfaz, lógica del servidor y
-              persistencia de datos.
-            </p>
-            <ul>
-              <li>
-                Construcción del flujo de registro y gestión de incidencias con
-                formularios y validaciones.
-              </li>
-              <li>
-                Trabajo con <strong>PHP, MySQL, HTML, CSS y JavaScript</strong>.
-              </li>
-              <li>
-                Práctica de roles, autenticación, operaciones CRUD y consultas
-                SQL.
-              </li>
-            </ul>
-          </article>
+/* ── ENTRY (experience / education) ── */
+.entry{margin-bottom:16px}
+.entry-row{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:1px}
+.entry-role{font-weight:600;color:#1C2540;font-size:14px}
+.entry-date{font-size:12px;color:#888;white-space:nowrap;flex-shrink:0}
+.entry-org{font-size:13px;color:#E85A3A;font-weight:500;margin-bottom:4px}
+.entry-loc{font-size:12px;color:#888}
+.entry-note{
+  font-size:12px;
+  color:#888;
+  font-style:italic;
+  margin-bottom:4px;
+}
+ul.bullets{
+  margin:5px 0 0 16px;
+  font-size:13px;
+  color:#333;
+  line-height:1.7;
+}
+ul.bullets li{margin-bottom:2px}
 
-          <article class="project">
-            <div class="project__header">
-              <h3>React Showcase</h3>
-              <span class="status">Finalizado</span>
-            </div>
-            <p>
-              Colección de proyectos prácticos con React, incluyendo un juego
-              tipo Tic-Tac-Toe y una pequeña colección conectada a PokéAPI.
-            </p>
-            <ul>
-              <li>
-                Uso de
-                <strong>React, React Router, JavaScript, HTML y CSS</strong>.
-              </li>
-              <li>Enfoque en componentes, navegación y consumo de datos.</li>
-            </ul>
-          </article>
+/* ── SKILLS ── */
+.skills-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:6px 32px;
+  font-size:13px;
+  color:#333;
+}
+.skill-row{display:flex;gap:6px;align-items:baseline}
+.skill-cat{font-weight:500;color:#1C2540;min-width:110px;flex-shrink:0}
+.skill-val{color:#444}
 
-          <article class="project">
-            <div class="project__header">
-              <h3>API Server Kudo</h3>
-              <span class="status">Finalizado</span>
-            </div>
-            <p>
-              API con autenticación de usuarios y control de acceso para
-              administradores, incluyendo carga de archivos CSV y persistencia
-              en base de datos.
-            </p>
-            <ul>
-              <li>
-                Uso de
-                <strong
-                  >Node.js, Express, PostgreSQL, JWT, Multer, Umzug y
-                  dotenv</strong
-                >.
-              </li>
-              <li>
-                Práctica de autorización, carga de datos y estructura backend.
-              </li>
-            </ul>
-          </article>
+/* ── PROJECTS ── */
+.project-entry{margin-bottom:12px}
+.project-row{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.project-name{font-weight:600;font-size:13.5px;color:#1C2540}
+.project-status{font-size:11px;color:#888;white-space:nowrap}
+.project-tech{font-size:12px;color:#E85A3A;margin:1px 0 2px}
+.project-desc{font-size:13px;color:#444;line-height:1.65}
+.project-link{font-size:12px;color:#888}
+.project-link a{color:#1C2540;text-decoration:none;border-bottom:1px solid #E4E0D8}
+.project-link a:hover{color:#E85A3A;border-bottom-color:#E85A3A}
 
-          <article class="project">
-            <div class="project__header">
-              <h3>API Base CRUD</h3>
-              <span class="status">Finalizado</span>
-            </div>
-            <p>
-              API REST pensada como base reutilizable para aplicaciones web o
-              móviles, con estructura clara y mantenible.
-            </p>
-            <ul>
-              <li>
-                Uso de
-                <strong>Node.js, Express, PostgreSQL y JSON Web Tokens</strong>.
-              </li>
-              <li>Aplicación de principios RESTful y operaciones CRUD.</li>
-            </ul>
-          </article>
-        </section>
+/* ── FOOTER ── */
+.cv-footer{
+  margin-top:32px;
+  padding-top:12px;
+  border-top:1px solid #E4E0D8;
+  font-size:11px;
+  color:#bbb;
+  text-align:right;
+}
 
-        <section class="card">
-          <h2>Formación</h2>
-          <div class="timeline-item">
-            <h3>CFGS en Desarrollo de Aplicaciones Web · CEAC FP</h3>
-            <p>España · 2024 - Actualidad</p>
-          </div>
-          <div class="timeline-item">
-            <h3>Programa intensivo de desarrollo web full-stack · Codeable</h3>
-            <p>2024</p>
-          </div>
-          <div class="timeline-item">
-            <h3>
-              Bachiller en Administración de Empresas · Universidad Nacional del
-              Callao
-            </h3>
-            <p>1997 - 2002</p>
-          </div>
-          <div class="timeline-item">
-            <h3>Diplomado en Gerencia de Ventas · Universidad ESAN</h3>
-            <p>2013</p>
-          </div>
-        </section>
+/* ── PRINT ── */
+@media print{
+  body{padding:32px 48px;font-size:12px}
+  .name{font-size:24px}
+  .section{margin-top:18px}
+  a{color:inherit!important;text-decoration:none!important;border-bottom:none!important}
+}
+@media(max-width:600px){
+  body{padding:28px 24px}
+  .skills-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
 
-        <section class="card">
-          <h2>Fortalezas transferibles</h2>
-          <ul class="clean-list">
-            <li>Comunicación con clientes y seguimiento de necesidades.</li>
-            <li>Resolución de conflictos y trato profesional.</li>
-            <li>Organización, constancia y adaptación al cambio.</li>
-            <li>Visión de negocio y orientación a soluciones útiles.</li>
-            <li>Trabajo progresivo y disciplinado en proyectos técnicos.</li>
-          </ul>
-        </section>
+<!-- ══ HEADER ══ -->
+<h1 class="name">Rosalee Lisbett Castro Toribio</h1>
+<p class="title-line">Desarrolladora Web · WordPress · PHP · JavaScript · E-learning</p>
+<p class="contact-line">
+  Valencia, España &nbsp;·&nbsp;
+  <a href="mailto:rosalee.castrot@gmail.com">rosalee.castrot@gmail.com</a> &nbsp;·&nbsp;
+  <a href="tel:+34698980239">+34 698 98 02 39</a><br>
+  <a href="https://linkedin.com/in/rosaleecastrotoribio" target="_blank">linkedin.com/in/rosaleecastrotoribio</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/RosaleeCastro" target="_blank">github.com/RosaleeCastro</a>
+  &nbsp;·&nbsp;
+  <a href="https://abelladigital.com" target="_blank">abelladigital.com</a>
+</p>
+<hr class="divider-top">
 
-        <section class="card card--wide">
-          <h2>Experiencia previa relevante</h2>
-          <div class="timeline-item">
-            <h3>Representante de Ventas · Representaciones A. Cumpa F</h3>
-            <p>Lima, Perú · 2021 - 2023</p>
-            <ul>
-              <li>Gestión de cartera de clientes y seguimiento de pedidos.</li>
-              <li>
-                Coordinación, cotizaciones y resolución de incidencias con
-                proveedores.
-              </li>
-            </ul>
-          </div>
-          <div class="timeline-item">
-            <h3>
-              Empresaria independiente · Marketing directo y gestión operativa
-            </h3>
-            <p>Lima, Perú · 2012 - 2020</p>
-            <ul>
-              <li>Coordinación de equipos y seguimiento comercial.</li>
-              <li>
-                Organización de tareas, atención al cliente y trabajo autónomo.
-              </li>
-            </ul>
-          </div>
-        </section>
 
-        <section class="card card--wide">
-          <h2>Idiomas</h2>
-          <p>
-            <strong>Español:</strong> nativo · <strong>Inglés:</strong> nivel
-            intermedio
-          </p>
-        </section>
-      </main>
+<!-- ══ PERFIL ══ -->
+<div class="section">
+  <h2 class="section-title">Perfil profesional</h2>
+  <p class="profile-text">
+    Técnica Superior en Desarrollo de Aplicaciones Web con base en administración de empresas y diez años de experiencia en gestión comercial y operativa. Trabajo con WordPress, PHP, JavaScript y React, y tengo experiencia real en proyectos desplegados en producción: web institucional y plataforma e-learning propia para CASAPERUVALENCIA, y desarrollo de landing pages y mantenimiento web en agencia de marketing. Fundadora de Abella Digital, un estudio de servicios digitales orientado a pymes, autónomos y tercer sector en Valencia, actualmente en fase de lanzamiento.
+  </p>
+</div>
+
+
+<!-- ══ FORMACIÓN ══ -->
+<div class="section">
+  <h2 class="section-title">Formación académica</h2>
+
+  <div class="entry">
+    <div class="entry-row">
+      <span class="entry-role">Técnica Superior en Desarrollo de Aplicaciones Web (CFGS DAW)</span>
+      <span class="entry-date">2024 – Jun 2026</span>
     </div>
-  </body>
+    <p class="entry-org">CEAC FP Online · España</p>
+    <p style="font-size:13px;color:#444;line-height:1.6">PHP, JavaScript, HTML5, CSS3, React, SQL, MongoDB, XAMPP, Docker, Git y GitHub, WordPress con Elementor y Divi, cPanel, despliegue de aplicaciones web. Prácticas FCT en empresa.</p>
+  </div>
+
+  <div class="entry">
+    <div class="entry-row">
+      <span class="entry-role">Programa intensivo de Desarrollo Web Full-Stack</span>
+      <span class="entry-date">2024</span>
+    </div>
+    <p class="entry-org">Codeable</p>
+    <p style="font-size:13px;color:#444">Node.js, Express, PostgreSQL, React, TypeScript, JWT y APIs REST.</p>
+  </div>
+
+  <div class="entry">
+    <div class="entry-row">
+      <span class="entry-role">Bachiller en Administración de Empresas</span>
+      <span class="entry-date">1997 – 2002</span>
+    </div>
+    <p class="entry-org">Universidad Nacional del Callao · Lima, Perú</p>
+  </div>
+
+  <div class="entry">
+    <div class="entry-row">
+      <span class="entry-role">Diplomado en Gerencia de Ventas</span>
+      <span class="entry-date">2013</span>
+    </div>
+    <p class="entry-org">Universidad ESAN · Lima, Perú</p>
+  </div>
+
+</div>
+
+
+<!-- ══ EXPERIENCIA ══ -->
+<div class="section">
+  <h2 class="section-title">Experiencia profesional</h2>
+
+  <div class="entry">
+    <div class="entry-row">
+      <span class="entry-role">Fundadora · Abella Digital</span>
+      <span class="entry-date">Jun 2026 – Actualidad</span>
+    </div>
+    <p class="entry-org">Valencia, España</p>
+    <p class="entry-note">Proyecto en fase de lanzamiento · abelladigital.com</p>
+    <ul class="bullets">
+      <li>Estudio de servicios digitales para pymes, autónomos y entidades del tercer sector.</li>
+      <li>Servicios: desarrollo web con WordPress, formación digital, integración de IA y automatización de procesos.</li>
+      <li>Especialización en economía circular y digitalización de asociaciones en Valencia.</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="entry-row">
+      <span class="entry-role">Desarrolladora Web · Prácticas FCT</span>
+      <span class="entry-date">Mar 2026 – Jun 2026</span>
+    </div>
+    <p class="entry-org">Asociación Cultural Casa Perú Valencia · Valencia, España</p>
+    <ul class="bullets">
+      <li>Desarrollé el nuevo sitio web institucional responsive en WordPress con HTML5, CSS3 y JavaScript.</li>
+      <li>Diseñé y construí una plataforma e-learning propia en <strong>PHP, JavaScript, HTML, CSS y MySQL</strong>, con cursos síncronos y asíncronos, recursos multimedia propios y gestión de usuarios y roles. Desplegada en producción en <strong>aula.casaperuvalencia.com</strong>.</li>
+      <li>Integré la plataforma con una API propia para el acceso a recursos externos.</li>
+      <li>Gestioné el despliegue completo en servidor mediante cPanel y configuración de hosting.</li>
+      <li>Formé al equipo de la asociación en el uso y administración de ambas plataformas.</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="entry-row">
+      <span class="entry-role">Desarrolladora Web · Prácticas FCT</span>
+      <span class="entry-date">Mar 2025 – May 2025</span>
+    </div>
+    <p class="entry-org">Nuntium Comunicación y Marketing · Valencia, España</p>
+    <ul class="bullets">
+      <li>Desarrollé y maquetaé landing pages para clientes de la agencia con <strong>WordPress, Elementor y Divi</strong>.</li>
+      <li>Apliqué optimización SEO on-page: estructura de contenidos, metaetiquetas, velocidad de carga y palabras clave locales.</li>
+      <li>Gestioné el mantenimiento web y actualizaciones para múltiples clientes.</li>
+      <li>Trabajé con cPanel y Hostinger para configuración y gestión de hosting.</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="entry-row">
+      <span class="entry-role">Representante de Ventas</span>
+      <span class="entry-date">2021 – 2023</span>
+    </div>
+    <p class="entry-org">Representaciones A. Cumpa F · Lima, Perú</p>
+    <ul class="bullets">
+      <li>Gestión de cartera de clientes, seguimiento de pedidos y coordinación con proveedores.</li>
+      <li>Resolución de incidencias y elaboración de cotizaciones.</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="entry-row">
+      <span class="entry-role">Empresaria independiente · Marketing directo y gestión operativa</span>
+      <span class="entry-date">2012 – 2020</span>
+    </div>
+    <p class="entry-org">Lima, Perú</p>
+    <ul class="bullets">
+      <li>Dirección de equipo comercial, planificación operativa y atención a clientes.</li>
+      <li>Gestión autónoma de resultados durante ocho años.</li>
+    </ul>
+  </div>
+
+</div>
+
+
+<!-- ══ PROYECTOS ══ -->
+<div class="section">
+  <h2 class="section-title">Proyectos técnicos</h2>
+
+  <div class="project-entry">
+    <div class="project-row">
+      <span class="project-name">Plataforma e-learning propia · Casa Perú Valencia</span>
+      <span class="project-status">En producción</span>
+    </div>
+    <p class="project-tech">PHP · JavaScript · HTML · CSS · MySQL · API REST · cPanel</p>
+    <p class="project-desc">Plataforma educativa construida desde cero con stack nativo. Cursos síncronos y asíncronos, recursos multimedia propios, gestión de usuarios con roles diferenciados e integración con API externa.</p>
+    <p class="project-link">→ <a href="https://aula.casaperuvalencia.com" target="_blank">aula.casaperuvalencia.com</a></p>
+  </div>
+
+  <div class="project-entry">
+    <div class="project-row">
+      <span class="project-name">Ticket Flow · Gestión de incidencias</span>
+      <span class="project-status">En desarrollo</span>
+    </div>
+    <p class="project-tech">PHP · MySQL · JavaScript · HTML · CSS</p>
+    <p class="project-desc">Aplicación web para registrar y dar seguimiento a tickets. Arquitectura completa con frontend, lógica de servidor y persistencia. Roles, autenticación y operaciones CRUD.</p>
+  </div>
+
+  <div class="project-entry">
+    <div class="project-row">
+      <span class="project-name">API Server Kudo · Backend con autenticación y control de acceso</span>
+      <span class="project-status">Finalizado</span>
+    </div>
+    <p class="project-tech">Node.js · Express · PostgreSQL · JWT · Multer</p>
+    <p class="project-desc">API REST con autenticación JWT, control de acceso por roles, carga de archivos CSV y persistencia en base de datos relacional.</p>
+  </div>
+
+</div>
+
+
+<!-- ══ HABILIDADES TÉCNICAS ══ -->
+<div class="section">
+  <h2 class="section-title">Habilidades técnicas</h2>
+  <div class="skills-grid">
+    <div class="skill-row"><span class="skill-cat">Frontend</span><span class="skill-val">HTML5, CSS3, JavaScript, React, TypeScript</span></div>
+    <div class="skill-row"><span class="skill-cat">Backend</span><span class="skill-val">PHP, Node.js, Express.js, API REST</span></div>
+    <div class="skill-row"><span class="skill-cat">Bases de datos</span><span class="skill-val">MySQL, SQL, MongoDB, PostgreSQL</span></div>
+    <div class="skill-row"><span class="skill-cat">CMS</span><span class="skill-val">WordPress, Elementor, Divi</span></div>
+    <div class="skill-row"><span class="skill-cat">E-learning</span><span class="skill-val">Plataforma propia PHP/MySQL, Moodle LMS</span></div>
+    <div class="skill-row"><span class="skill-cat">DevOps y entorno</span><span class="skill-val">Git, GitHub, Docker, XAMPP, cPanel, Hostinger</span></div>
+    <div class="skill-row"><span class="skill-cat">SEO y analítica</span><span class="skill-val">SEO on-page, Google Analytics, Search Console</span></div>
+    <div class="skill-row"><span class="skill-cat">Otros</span><span class="skill-val">IA aplicada, RGPD básico, Google Workspace</span></div>
+  </div>
+</div>
+
+
+<!-- ══ IDIOMAS ══ -->
+<div class="section">
+  <h2 class="section-title">Idiomas</h2>
+  <div class="skills-grid">
+    <div class="skill-row"><span class="skill-cat">Español</span><span class="skill-val">Nativo</span></div>
+    <div class="skill-row"><span class="skill-cat">Inglés</span><span class="skill-val">Intermedio (B1) — lectura técnica avanzada</span></div>
+  </div>
+</div>
+
+
+<p class="cv-footer">Rosalee Lisbett Castro Toribio · rosalee.castrot@gmail.com · +34 698 98 02 39 · Valencia · Junio 2026</p>
+
+</body>
 </html>
