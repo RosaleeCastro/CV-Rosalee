@@ -1,352 +1,684 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Rosalee Lisbett Castro Toribio — Desarrolladora web. WordPress, PHP, JavaScript, React, e-learning. Valencia, España.">
-<meta name="keywords" content="desarrolladora web Valencia, WordPress Elementor Divi, PHP JavaScript React, e-learning plataforma propia, SEO, API REST, MySQL MongoDB, Docker, Node.js">
-<title>Rosalee Lisbett Castro Toribio — CV</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,400&display=swap" rel="stylesheet">
-<style>
-*{box-sizing:border-box;margin:0;padding:0}
-html{font-size:14.5px}
-body{
-  font-family:'DM Sans',sans-serif;
-  background:#fff;
-  color:#1a1a1a;
-  line-height:1.6;
-  max-width:800px;
-  margin:0 auto;
-  padding:60px 72px;
-}
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Rosalee Lisbett Castro Toribio — Desarrolladora web. WordPress, PHP, JavaScript, React, plataforma e-learning propia, SEO. Valencia, España."
+    />
+    <meta
+      name="keywords"
+      content="desarrolladora web Valencia, WordPress Elementor Divi, PHP JavaScript React, plataforma e-learning PHP MySQL, SEO on-page, API REST, Docker, Node.js, MongoDB, MySQL"
+    />
+    <title>Rosalee Lisbett Castro Toribio — Desarrolladora Web</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      /* ── RESET ── */
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
 
-/* ── NAME BLOCK ── */
-.name{
-  font-family:'Syne',sans-serif;
-  font-size:30px;
-  font-weight:800;
-  color:#1C2540;
-  letter-spacing:-0.5px;
-  text-align:center;
-  margin-bottom:6px;
-}
-.title-line{
-  text-align:center;
-  font-size:12.5px;
-  color:#E85A3A;
-  font-weight:500;
-  letter-spacing:1.5px;
-  text-transform:uppercase;
-  margin-bottom:10px;
-}
-.contact-line{
-  text-align:center;
-  font-size:12px;
-  color:#555;
-  line-height:1.8;
-}
-.contact-line a{color:#1C2540;text-decoration:none;border-bottom:1px solid #E4E0D8}
-.contact-line a:hover{border-bottom-color:#E85A3A;color:#E85A3A}
-.divider-top{
-  border:none;
-  border-top:2px solid #1C2540;
-  margin:16px 0 0;
-}
+      /* ── TOKENS ── */
+      :root {
+        --navy: #1c2540;
+        --coral: #e85a3a;
+        --amber: #f2a125;
+        --body: #2c2c2c;
+        --muted: #5a5a5a;
+        --light: #888888;
+        --rule: #d8d4cc;
+        --bg: #ffffff;
+      }
 
-/* ── SECTIONS ── */
-.section{margin-top:26px}
-.section-title{
-  font-family:'Syne',sans-serif;
-  font-size:11px;
-  font-weight:700;
-  text-transform:uppercase;
-  letter-spacing:2.5px;
-  color:#1C2540;
-  padding-bottom:5px;
-  border-bottom:1.5px solid #E85A3A;
-  margin-bottom:14px;
-}
+      /* ── BASE ── */
+      html {
+        font-size: 14px;
+      }
+      body {
+        font-family: "DM Sans", sans-serif;
+        background: var(--bg);
+        color: var(--body);
+        line-height: 1.65;
+        max-width: 780px;
+        margin: 0 auto;
+        padding: 56px 64px;
+      }
 
-/* ── PROFILE ── */
-.profile-text{
-  font-size:13.5px;
-  color:#333;
-  line-height:1.7;
-}
+      /* ── NAME BLOCK ── */
+      .cv-name {
+        font-family: "Syne", sans-serif;
+        font-size: 28px;
+        font-weight: 800;
+        color: var(--navy);
+        letter-spacing: -0.3px;
+        margin-bottom: 3px;
+      }
+      .cv-subtitle {
+        font-size: 11.5px;
+        font-weight: 500;
+        color: var(--coral);
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        margin-bottom: 10px;
+      }
+      .cv-contact {
+        font-size: 12px;
+        color: var(--muted);
+        line-height: 1.8;
+      }
+      .cv-contact a {
+        color: var(--muted);
+        text-decoration: none;
+        border-bottom: 1px solid var(--rule);
+      }
+      .cv-contact a:hover {
+        color: var(--navy);
+        border-bottom-color: var(--navy);
+      }
+      .cv-contact .sep {
+        margin: 0 6px;
+        color: var(--rule);
+      }
 
-/* ── ENTRY (experience / education) ── */
-.entry{margin-bottom:16px}
-.entry-row{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:1px}
-.entry-role{font-weight:600;color:#1C2540;font-size:14px}
-.entry-date{font-size:12px;color:#888;white-space:nowrap;flex-shrink:0}
-.entry-org{font-size:13px;color:#E85A3A;font-weight:500;margin-bottom:4px}
-.entry-loc{font-size:12px;color:#888}
-.entry-note{
-  font-size:12px;
-  color:#888;
-  font-style:italic;
-  margin-bottom:4px;
-}
-ul.bullets{
-  margin:5px 0 0 16px;
-  font-size:13px;
-  color:#333;
-  line-height:1.7;
-}
-ul.bullets li{margin-bottom:2px}
+      /* Thin coral rule under header */
+      .header-rule {
+        border: none;
+        border-top: 1.5px solid var(--coral);
+        margin: 18px 0 0;
+      }
 
-/* ── SKILLS ── */
-.skills-grid{
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:6px 32px;
-  font-size:13px;
-  color:#333;
-}
-.skill-row{display:flex;gap:6px;align-items:baseline}
-.skill-cat{font-weight:500;color:#1C2540;min-width:110px;flex-shrink:0}
-.skill-val{color:#444}
+      /* ── SECTION ── */
+      .section {
+        margin-top: 28px;
+      }
 
-/* ── PROJECTS ── */
-.project-entry{margin-bottom:12px}
-.project-row{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
-.project-name{font-weight:600;font-size:13.5px;color:#1C2540}
-.project-status{font-size:11px;color:#888;white-space:nowrap}
-.project-tech{font-size:12px;color:#E85A3A;margin:1px 0 2px}
-.project-desc{font-size:13px;color:#444;line-height:1.65}
-.project-link{font-size:12px;color:#888}
-.project-link a{color:#1C2540;text-decoration:none;border-bottom:1px solid #E4E0D8}
-.project-link a:hover{color:#E85A3A;border-bottom-color:#E85A3A}
+      .section-heading {
+        font-family: "Syne", sans-serif;
+        font-size: 10px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 2.5px;
+        color: var(--navy);
+        padding-bottom: 6px;
+        border-bottom: 1px solid var(--rule);
+        margin-bottom: 16px;
+      }
 
-/* ── FOOTER ── */
-.cv-footer{
-  margin-top:32px;
-  padding-top:12px;
-  border-top:1px solid #E4E0D8;
-  font-size:11px;
-  color:#bbb;
-  text-align:right;
-}
+      /* ── PERFIL ── */
+      .profile {
+        font-size: 13.5px;
+        color: var(--body);
+        line-height: 1.75;
+        max-width: 680px;
+        text-align: justify;
+        hyphens: auto;
+      }
 
-/* ── PRINT ── */
-@media print{
-  body{padding:32px 48px;font-size:12px}
-  .name{font-size:24px}
-  .section{margin-top:18px}
-  a{color:inherit!important;text-decoration:none!important;border-bottom:none!important}
-}
-@media(max-width:600px){
-  body{padding:28px 24px}
-  .skills-grid{grid-template-columns:1fr}
-}
-</style>
-</head>
-<body>
+      /* ── EXPERIENCE ENTRY ── */
+      .entry {
+        margin-bottom: 18px;
+      }
+      .entry:last-child {
+        margin-bottom: 0;
+      }
 
-<!-- ══ HEADER ══ -->
-<h1 class="name">Rosalee Lisbett Castro Toribio</h1>
-<p class="title-line">Desarrolladora Web · WordPress · PHP · JavaScript · E-learning</p>
-<p class="contact-line">
-  Valencia, España &nbsp;·&nbsp;
-  <a href="mailto:rosalee.castrot@gmail.com">rosalee.castrot@gmail.com</a> &nbsp;·&nbsp;
-  <a href="tel:+34698980239">+34 698 98 02 39</a><br>
-  <a href="https://linkedin.com/in/rosaleecastrotoribio" target="_blank">linkedin.com/in/rosaleecastrotoribio</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/RosaleeCastro" target="_blank">github.com/RosaleeCastro</a>
-  &nbsp;·&nbsp;
-  <a href="https://abelladigital.com" target="_blank">abelladigital.com</a>
-</p>
-<hr class="divider-top">
+      .entry-top {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 16px;
+      }
+      .entry-role {
+        font-family: "Syne", sans-serif;
+        font-size: 14px;
+        font-weight: 700;
+        color: var(--navy);
+        line-height: 1.3;
+      }
+      .entry-date {
+        font-size: 12px;
+        color: var(--light);
+        white-space: nowrap;
+        flex-shrink: 0;
+      }
+      .entry-org {
+        font-size: 13px;
+        font-weight: 500;
+        color: var(--coral);
+        margin: 2px 0 1px;
+      }
+      .entry-loc {
+        font-size: 12px;
+        color: var(--light);
+        margin-bottom: 6px;
+      }
+      .entry-note {
+        font-size: 12px;
+        color: var(--light);
+        font-style: italic;
+        margin-bottom: 5px;
+      }
 
+      .bullets {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+      }
+      .bullets li {
+        font-size: 13px;
+        color: var(--body);
+        line-height: 1.7;
+        padding-left: 14px;
+        position: relative;
+        margin-bottom: 2px;
+      }
+      .bullets li::before {
+        content: "–";
+        position: absolute;
+        left: 0;
+        color: var(--coral);
+        font-weight: 500;
+      }
 
-<!-- ══ PERFIL ══ -->
-<div class="section">
-  <h2 class="section-title">Perfil profesional</h2>
-  <p class="profile-text">
-    Técnica Superior en Desarrollo de Aplicaciones Web con base en administración de empresas y diez años de experiencia en gestión comercial y operativa. Trabajo con WordPress, PHP, JavaScript y React, y tengo experiencia real en proyectos desplegados en producción: web institucional y plataforma e-learning propia para CASAPERUVALENCIA, y desarrollo de landing pages y mantenimiento web en agencia de marketing. Fundadora de Abella Digital, un estudio de servicios digitales orientado a pymes, autónomos y tercer sector en Valencia, actualmente en fase de lanzamiento.
-  </p>
-</div>
+      /* ── EDUCATION ── */
+      .edu {
+        margin-bottom: 14px;
+      }
+      .edu:last-child {
+        margin-bottom: 0;
+      }
+      .edu-top {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 16px;
+      }
+      .edu-title {
+        font-family: "Syne", sans-serif;
+        font-size: 13.5px;
+        font-weight: 700;
+        color: var(--navy);
+      }
+      .edu-date {
+        font-size: 12px;
+        color: var(--light);
+        white-space: nowrap;
+        flex-shrink: 0;
+      }
+      .edu-center {
+        font-size: 13px;
+        color: var(--coral);
+        font-weight: 500;
+        margin: 1px 0;
+      }
+      .edu-detail {
+        font-size: 12.5px;
+        color: var(--muted);
+        line-height: 1.65;
+        margin-top: 3px;
+        text-align: justify;
+        hyphens: auto;
+      }
 
+      /* ── SKILLS ── */
+      .skill-line {
+        display: flex;
+        gap: 0;
+        font-size: 13px;
+        line-height: 1.75;
+        margin-bottom: 1px;
+      }
+      .skill-cat {
+        font-weight: 600;
+        color: var(--navy);
+        min-width: 160px;
+        flex-shrink: 0;
+      }
+      .skill-val {
+        color: var(--body);
+      }
 
-<!-- ══ FORMACIÓN ══ -->
-<div class="section">
-  <h2 class="section-title">Formación académica</h2>
+      /* ── PROJECTS ── */
+      .proj {
+        margin-bottom: 14px;
+      }
+      .proj:last-child {
+        margin-bottom: 0;
+      }
+      .proj-top {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 16px;
+        margin-bottom: 1px;
+      }
+      .proj-name {
+        font-family: "Syne", sans-serif;
+        font-size: 13.5px;
+        font-weight: 700;
+        color: var(--navy);
+      }
+      .proj-state {
+        font-size: 11px;
+        color: var(--light);
+        white-space: nowrap;
+        flex-shrink: 0;
+      }
+      .proj-tech {
+        font-size: 12px;
+        color: var(--coral);
+        font-weight: 500;
+        margin-bottom: 3px;
+      }
+      .proj-desc {
+        font-size: 13px;
+        color: var(--body);
+        line-height: 1.65;
+        text-align: justify;
+        hyphens: auto;
+      }
+      .proj-url {
+        font-size: 12px;
+        color: var(--light);
+        margin-top: 2px;
+      }
+      .proj-url a {
+        color: var(--navy);
+        text-decoration: none;
+        border-bottom: 1px solid var(--rule);
+      }
+      .proj-url a:hover {
+        border-bottom-color: var(--navy);
+      }
 
-  <div class="entry">
-    <div class="entry-row">
-      <span class="entry-role">Técnica Superior en Desarrollo de Aplicaciones Web (CFGS DAW)</span>
-      <span class="entry-date">2024 – Jun 2026</span>
+      /* ── FOOTER ── */
+      .cv-foot {
+        margin-top: 36px;
+        padding-top: 12px;
+        border-top: 1px solid var(--rule);
+        font-size: 11px;
+        color: var(--light);
+        text-align: right;
+      }
+
+      /* ── PRINT ── */
+      @media print {
+        body {
+          padding: 32px 44px;
+          font-size: 12px;
+        }
+        .cv-name {
+          font-size: 22px;
+        }
+        .section {
+          margin-top: 20px;
+        }
+        a {
+          color: inherit !important;
+          text-decoration: none !important;
+          border: none !important;
+        }
+      }
+      @media (max-width: 560px) {
+        body {
+          padding: 28px 20px;
+        }
+        .entry-top,
+        .edu-top,
+        .proj-top {
+          flex-direction: column;
+          gap: 2px;
+        }
+        .entry-date,
+        .edu-date,
+        .proj-state {
+          text-align: left;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- ══════════ ENCABEZADO ══════════ -->
+    <h1 class="cv-name">Rosalee Lisbett Castro Toribio</h1>
+    <p class="cv-subtitle">
+      Desarrolladora Web &nbsp;·&nbsp; WordPress · PHP · JavaScript · E-learning
+    </p>
+    <p class="cv-contact">
+      Valencia, España
+      <span class="sep">|</span>
+      <a href="mailto:rosalee.castrot@gmail.com">rosalee.castrot@gmail.com</a>
+      <span class="sep">|</span>
+      <a href="tel:+34698980239">+34 698 98 02 39</a>
+      <span class="sep">|</span>
+      <a href="https://linkedin.com/in/rosaleecastrotoribio" target="_blank"
+        >linkedin.com/in/rosaleecastrotoribio</a
+      >
+      <span class="sep">|</span>
+      <a href="https://github.com/RosaleeCastro" target="_blank"
+        >github.com/RosaleeCastro</a
+      >
+      <span class="sep">|</span>
+      <a href="https://abelladigital.com" target="_blank">abelladigital.com</a>
+    </p>
+    <hr class="header-rule" />
+
+    <!-- ══════════ PERFIL PROFESIONAL ══════════ -->
+    <div class="section">
+      <h2 class="section-heading">Perfil profesional</h2>
+      <p class="profile">
+        Desarrollo aplicaciones web y plataformas digitales con PHP, JavaScript,
+        WordPress y React. Tengo proyectos reales en producción: una plataforma
+        e-learning propia construida desde cero en PHP y MySQL —disponible en
+        aula.casaperuvalencia.com— y landing pages para clientes en agencia de
+        marketing. Mi formación previa en administración de empresas me permite
+        entender cada proyecto desde el negocio, no solo desde el código.
+        Fundadora de Abella Digital, servicios digitales para pymes y tercer
+        sector en Valencia.
+      </p>
     </div>
-    <p class="entry-org">CEAC FP Online · España</p>
-    <p style="font-size:13px;color:#444;line-height:1.6">PHP, JavaScript, HTML5, CSS3, React, SQL, MongoDB, XAMPP, Docker, Git y GitHub, WordPress con Elementor y Divi, cPanel, despliegue de aplicaciones web. Prácticas FCT en empresa.</p>
-  </div>
 
-  <div class="entry">
-    <div class="entry-row">
-      <span class="entry-role">Programa intensivo de Desarrollo Web Full-Stack</span>
-      <span class="entry-date">2024</span>
+    <!-- ══════════ EXPERIENCIA LABORAL ══════════ -->
+    <div class="section">
+      <h2 class="section-heading">Experiencia laboral</h2>
+
+      <!-- Abella Digital -->
+      <div class="entry">
+        <div class="entry-top">
+          <span class="entry-role">Fundadora · Abella Digital</span>
+          <span class="entry-date">Jun 2026 – Actualidad</span>
+        </div>
+        <p class="entry-org">Valencia, España</p>
+        <p class="entry-note">
+          Proyecto en fase de lanzamiento · abelladigital.com
+        </p>
+        <ul class="bullets">
+          <li>
+            Estudio de servicios digitales orientado a pymes, autónomos y
+            entidades del tercer sector.
+          </li>
+          <li>
+            Servicios: desarrollo web con WordPress, formación digital,
+            integración de IA y automatización de procesos para pequeños
+            negocios en Valencia.
+          </li>
+        </ul>
+      </div>
+
+      <!-- CASAPERUVALENCIA -->
+      <div class="entry">
+        <div class="entry-top">
+          <span class="entry-role">Desarrolladora Web · Prácticas FCT</span>
+          <span class="entry-date">Mar 2026 – Jun 2026</span>
+        </div>
+        <p class="entry-org">Asociación Cultural Casa Perú Valencia</p>
+        <p class="entry-loc">Valencia, España</p>
+        <ul class="bullets">
+          <li>
+            Desarrollé el nuevo sitio web institucional responsive con
+            WordPress, HTML5, CSS3 y JavaScript.
+          </li>
+          <li>
+            Diseñé y construí una plataforma e-learning propia desde cero en
+            PHP, JavaScript, HTML, CSS y MySQL, con cursos síncronos y
+            asíncronos, recursos multimedia propios y gestión de usuarios con
+            roles diferenciados. Desplegada en producción en
+            aula.casaperuvalencia.com.
+          </li>
+          <li>
+            Integré la plataforma con una API propia para el acceso a recursos
+            externos.
+          </li>
+          <li>Gestioné el despliegue completo en servidor con cPanel.</li>
+          <li>
+            Formé al equipo administrador de la asociación en el uso de ambas
+            plataformas.
+          </li>
+        </ul>
+      </div>
+
+      <!-- Nuntium -->
+      <div class="entry">
+        <div class="entry-top">
+          <span class="entry-role">Desarrolladora Web · Prácticas FCT</span>
+          <span class="entry-date">Mar 2025 – May 2025</span>
+        </div>
+        <p class="entry-org">Nuntium Comunicación y Marketing</p>
+        <p class="entry-loc">Valencia, España</p>
+        <ul class="bullets">
+          <li>
+            Desarrollo y maquetación de landing pages orientadas a conversión
+            con WordPress, Elementor y Divi.
+          </li>
+          <li>
+            Optimización SEO on-page: metaetiquetas, estructura de contenidos,
+            palabras clave y velocidad de carga.
+          </li>
+          <li>
+            Mantenimiento web y actualizaciones para múltiples clientes de la
+            agencia.
+          </li>
+          <li>Gestión de hosting con cPanel y Hostinger.</li>
+        </ul>
+      </div>
+
+      <!-- Ventas -->
+      <div class="entry">
+        <div class="entry-top">
+          <span class="entry-role">Representante de Ventas</span>
+          <span class="entry-date">2021 – 2023</span>
+        </div>
+        <p class="entry-org">Representaciones A. Cumpa F</p>
+        <p class="entry-loc">Lima, Perú</p>
+        <ul class="bullets">
+          <li>
+            Gestión de cartera de clientes, seguimiento de pedidos y
+            coordinación con proveedores.
+          </li>
+          <li>
+            Cotizaciones, resolución de incidencias y mantenimiento de
+            relaciones comerciales.
+          </li>
+        </ul>
+      </div>
+
+      <!-- Independiente -->
+      <div class="entry">
+        <div class="entry-top">
+          <span class="entry-role"
+            >Empresaria independiente · Marketing directo y gestión
+            operativa</span
+          >
+          <span class="entry-date">2012 – 2020</span>
+        </div>
+        <p class="entry-loc">Lima, Perú</p>
+        <ul class="bullets">
+          <li>
+            Dirección de equipo comercial, planificación operativa y atención a
+            clientes durante ocho años.
+          </li>
+        </ul>
+      </div>
     </div>
-    <p class="entry-org">Codeable</p>
-    <p style="font-size:13px;color:#444">Node.js, Express, PostgreSQL, React, TypeScript, JWT y APIs REST.</p>
-  </div>
 
-  <div class="entry">
-    <div class="entry-row">
-      <span class="entry-role">Bachiller en Administración de Empresas</span>
-      <span class="entry-date">1997 – 2002</span>
+    <!-- ══════════ FORMACIÓN ACADÉMICA ══════════ -->
+    <div class="section">
+      <h2 class="section-heading">Formación académica</h2>
+
+      <div class="edu">
+        <div class="edu-top">
+          <span class="edu-title"
+            >Técnica Superior en Desarrollo de Aplicaciones Web (CFGS DAW)</span
+          >
+          <span class="edu-date">2024 – Jun 2026</span>
+        </div>
+        <p class="edu-center">CEAC FP Online · España</p>
+        <p class="edu-detail">
+          PHP, JavaScript, HTML5, CSS3, React, SQL, MongoDB, XAMPP, Docker, Git
+          y GitHub, WordPress con Elementor y Divi, cPanel, despliegue de
+          aplicaciones web. Prácticas FCT en empresa.
+        </p>
+      </div>
+
+      <div class="edu">
+        <div class="edu-top">
+          <span class="edu-title"
+            >Programa intensivo de Desarrollo Web Full-Stack</span
+          >
+          <span class="edu-date">2024</span>
+        </div>
+        <p class="edu-center">Codeable</p>
+        <p class="edu-detail">
+          Node.js, Express, PostgreSQL, React, TypeScript, JWT, APIs REST y
+          arquitectura backend.
+        </p>
+      </div>
+
+      <div class="edu">
+        <div class="edu-top">
+          <span class="edu-title">Bachiller en Administración de Empresas</span>
+          <span class="edu-date">1997 – 2002</span>
+        </div>
+        <p class="edu-center">Universidad Nacional del Callao · Lima, Perú</p>
+      </div>
+
+      <div class="edu">
+        <div class="edu-top">
+          <span class="edu-title">Diplomado en Gerencia de Ventas</span>
+          <span class="edu-date">2013</span>
+        </div>
+        <p class="edu-center">Universidad ESAN · Lima, Perú</p>
+      </div>
     </div>
-    <p class="entry-org">Universidad Nacional del Callao · Lima, Perú</p>
-  </div>
 
-  <div class="entry">
-    <div class="entry-row">
-      <span class="entry-role">Diplomado en Gerencia de Ventas</span>
-      <span class="entry-date">2013</span>
+    <!-- ══════════ PROYECTOS TÉCNICOS ══════════ -->
+    <div class="section">
+      <h2 class="section-heading">Proyectos técnicos</h2>
+
+      <div class="proj">
+        <div class="proj-top">
+          <span class="proj-name"
+            >Plataforma e-learning propia · Casa Perú Valencia</span
+          >
+          <span class="proj-state">En producción</span>
+        </div>
+        <p class="proj-tech">
+          PHP · JavaScript · HTML · CSS · MySQL · API REST · cPanel
+        </p>
+        <p class="proj-desc">
+          Plataforma educativa construida desde cero con stack nativo. Incluye
+          cursos síncronos y asíncronos, recursos multimedia propios, roles de
+          usuario y conexión con API externa.
+        </p>
+        <p class="proj-url">
+          Disponible en:
+          <a href="https://aula.casaperuvalencia.com" target="_blank"
+            >aula.casaperuvalencia.com</a
+          >
+        </p>
+      </div>
+
+      <div class="proj">
+        <div class="proj-top">
+          <span class="proj-name">Ticket Flow · Gestión de incidencias</span>
+          <span class="proj-state">En desarrollo</span>
+        </div>
+        <p class="proj-tech">PHP · MySQL · JavaScript · HTML · CSS</p>
+        <p class="proj-desc">
+          Aplicación web para registrar y dar seguimiento a tickets.
+          Arquitectura completa con frontend, lógica de servidor y persistencia.
+          Roles, autenticación y CRUD completo.
+        </p>
+      </div>
+
+      <div class="proj">
+        <div class="proj-top">
+          <span class="proj-name"
+            >API Server Kudo · Backend con autenticación y control de
+            acceso</span
+          >
+          <span class="proj-state">Finalizado</span>
+        </div>
+        <p class="proj-tech">Node.js · Express · PostgreSQL · JWT · Multer</p>
+        <p class="proj-desc">
+          API REST con autenticación JWT, control de acceso por roles, carga de
+          archivos CSV y persistencia en base de datos relacional.
+        </p>
+      </div>
     </div>
-    <p class="entry-org">Universidad ESAN · Lima, Perú</p>
-  </div>
 
-</div>
-
-
-<!-- ══ EXPERIENCIA ══ -->
-<div class="section">
-  <h2 class="section-title">Experiencia profesional</h2>
-
-  <div class="entry">
-    <div class="entry-row">
-      <span class="entry-role">Fundadora · Abella Digital</span>
-      <span class="entry-date">Jun 2026 – Actualidad</span>
+    <!-- ══════════ HABILIDADES TÉCNICAS ══════════ -->
+    <div class="section">
+      <h2 class="section-heading">Habilidades técnicas</h2>
+      <div class="skill-line">
+        <span class="skill-cat">Frontend</span
+        ><span class="skill-val"
+          >HTML5, CSS3, JavaScript, React, TypeScript, diseño responsive</span
+        >
+      </div>
+      <div class="skill-line">
+        <span class="skill-cat">Backend</span
+        ><span class="skill-val">PHP, Node.js, Express.js, API REST, JWT</span>
+      </div>
+      <div class="skill-line">
+        <span class="skill-cat">Bases de datos</span
+        ><span class="skill-val">MySQL, SQL, MongoDB, PostgreSQL</span>
+      </div>
+      <div class="skill-line">
+        <span class="skill-cat">CMS</span
+        ><span class="skill-val">WordPress, Elementor, Divi</span>
+      </div>
+      <div class="skill-line">
+        <span class="skill-cat">E-learning</span
+        ><span class="skill-val"
+          >Plataforma propia (PHP/MySQL), Moodle LMS</span
+        >
+      </div>
+      <div class="skill-line">
+        <span class="skill-cat">DevOps y entorno</span
+        ><span class="skill-val"
+          >Git, GitHub, Docker, XAMPP, cPanel, Hostinger</span
+        >
+      </div>
+      <div class="skill-line">
+        <span class="skill-cat">SEO y analítica</span
+        ><span class="skill-val"
+          >SEO on-page, Google Search Console, Google Analytics</span
+        >
+      </div>
+      <div class="skill-line">
+        <span class="skill-cat">Otros</span
+        ><span class="skill-val"
+          >IA aplicada, RGPD básico, Google Workspace</span
+        >
+      </div>
     </div>
-    <p class="entry-org">Valencia, España</p>
-    <p class="entry-note">Proyecto en fase de lanzamiento · abelladigital.com</p>
-    <ul class="bullets">
-      <li>Estudio de servicios digitales para pymes, autónomos y entidades del tercer sector.</li>
-      <li>Servicios: desarrollo web con WordPress, formación digital, integración de IA y automatización de procesos.</li>
-      <li>Especialización en economía circular y digitalización de asociaciones en Valencia.</li>
-    </ul>
-  </div>
 
-  <div class="entry">
-    <div class="entry-row">
-      <span class="entry-role">Desarrolladora Web · Prácticas FCT</span>
-      <span class="entry-date">Mar 2026 – Jun 2026</span>
+    <!-- ══════════ IDIOMAS ══════════ -->
+    <div class="section">
+      <h2 class="section-heading">Idiomas</h2>
+      <div class="skill-line">
+        <span class="skill-cat">Español</span
+        ><span class="skill-val">Nativo</span>
+      </div>
+      <div class="skill-line">
+        <span class="skill-cat">Inglés</span
+        ><span class="skill-val">Intermedio B1 — lectura técnica avanzada</span>
+      </div>
     </div>
-    <p class="entry-org">Asociación Cultural Casa Perú Valencia · Valencia, España</p>
-    <ul class="bullets">
-      <li>Desarrollé el nuevo sitio web institucional responsive en WordPress con HTML5, CSS3 y JavaScript.</li>
-      <li>Diseñé y construí una plataforma e-learning propia en <strong>PHP, JavaScript, HTML, CSS y MySQL</strong>, con cursos síncronos y asíncronos, recursos multimedia propios y gestión de usuarios y roles. Desplegada en producción en <strong>aula.casaperuvalencia.com</strong>.</li>
-      <li>Integré la plataforma con una API propia para el acceso a recursos externos.</li>
-      <li>Gestioné el despliegue completo en servidor mediante cPanel y configuración de hosting.</li>
-      <li>Formé al equipo de la asociación en el uso y administración de ambas plataformas.</li>
-    </ul>
-  </div>
 
-  <div class="entry">
-    <div class="entry-row">
-      <span class="entry-role">Desarrolladora Web · Prácticas FCT</span>
-      <span class="entry-date">Mar 2025 – May 2025</span>
-    </div>
-    <p class="entry-org">Nuntium Comunicación y Marketing · Valencia, España</p>
-    <ul class="bullets">
-      <li>Desarrollé y maquetaé landing pages para clientes de la agencia con <strong>WordPress, Elementor y Divi</strong>.</li>
-      <li>Apliqué optimización SEO on-page: estructura de contenidos, metaetiquetas, velocidad de carga y palabras clave locales.</li>
-      <li>Gestioné el mantenimiento web y actualizaciones para múltiples clientes.</li>
-      <li>Trabajé con cPanel y Hostinger para configuración y gestión de hosting.</li>
-    </ul>
-  </div>
-
-  <div class="entry">
-    <div class="entry-row">
-      <span class="entry-role">Representante de Ventas</span>
-      <span class="entry-date">2021 – 2023</span>
-    </div>
-    <p class="entry-org">Representaciones A. Cumpa F · Lima, Perú</p>
-    <ul class="bullets">
-      <li>Gestión de cartera de clientes, seguimiento de pedidos y coordinación con proveedores.</li>
-      <li>Resolución de incidencias y elaboración de cotizaciones.</li>
-    </ul>
-  </div>
-
-  <div class="entry">
-    <div class="entry-row">
-      <span class="entry-role">Empresaria independiente · Marketing directo y gestión operativa</span>
-      <span class="entry-date">2012 – 2020</span>
-    </div>
-    <p class="entry-org">Lima, Perú</p>
-    <ul class="bullets">
-      <li>Dirección de equipo comercial, planificación operativa y atención a clientes.</li>
-      <li>Gestión autónoma de resultados durante ocho años.</li>
-    </ul>
-  </div>
-
-</div>
-
-
-<!-- ══ PROYECTOS ══ -->
-<div class="section">
-  <h2 class="section-title">Proyectos técnicos</h2>
-
-  <div class="project-entry">
-    <div class="project-row">
-      <span class="project-name">Plataforma e-learning propia · Casa Perú Valencia</span>
-      <span class="project-status">En producción</span>
-    </div>
-    <p class="project-tech">PHP · JavaScript · HTML · CSS · MySQL · API REST · cPanel</p>
-    <p class="project-desc">Plataforma educativa construida desde cero con stack nativo. Cursos síncronos y asíncronos, recursos multimedia propios, gestión de usuarios con roles diferenciados e integración con API externa.</p>
-    <p class="project-link">→ <a href="https://aula.casaperuvalencia.com" target="_blank">aula.casaperuvalencia.com</a></p>
-  </div>
-
-  <div class="project-entry">
-    <div class="project-row">
-      <span class="project-name">Ticket Flow · Gestión de incidencias</span>
-      <span class="project-status">En desarrollo</span>
-    </div>
-    <p class="project-tech">PHP · MySQL · JavaScript · HTML · CSS</p>
-    <p class="project-desc">Aplicación web para registrar y dar seguimiento a tickets. Arquitectura completa con frontend, lógica de servidor y persistencia. Roles, autenticación y operaciones CRUD.</p>
-  </div>
-
-  <div class="project-entry">
-    <div class="project-row">
-      <span class="project-name">API Server Kudo · Backend con autenticación y control de acceso</span>
-      <span class="project-status">Finalizado</span>
-    </div>
-    <p class="project-tech">Node.js · Express · PostgreSQL · JWT · Multer</p>
-    <p class="project-desc">API REST con autenticación JWT, control de acceso por roles, carga de archivos CSV y persistencia en base de datos relacional.</p>
-  </div>
-
-</div>
-
-
-<!-- ══ HABILIDADES TÉCNICAS ══ -->
-<div class="section">
-  <h2 class="section-title">Habilidades técnicas</h2>
-  <div class="skills-grid">
-    <div class="skill-row"><span class="skill-cat">Frontend</span><span class="skill-val">HTML5, CSS3, JavaScript, React, TypeScript</span></div>
-    <div class="skill-row"><span class="skill-cat">Backend</span><span class="skill-val">PHP, Node.js, Express.js, API REST</span></div>
-    <div class="skill-row"><span class="skill-cat">Bases de datos</span><span class="skill-val">MySQL, SQL, MongoDB, PostgreSQL</span></div>
-    <div class="skill-row"><span class="skill-cat">CMS</span><span class="skill-val">WordPress, Elementor, Divi</span></div>
-    <div class="skill-row"><span class="skill-cat">E-learning</span><span class="skill-val">Plataforma propia PHP/MySQL, Moodle LMS</span></div>
-    <div class="skill-row"><span class="skill-cat">DevOps y entorno</span><span class="skill-val">Git, GitHub, Docker, XAMPP, cPanel, Hostinger</span></div>
-    <div class="skill-row"><span class="skill-cat">SEO y analítica</span><span class="skill-val">SEO on-page, Google Analytics, Search Console</span></div>
-    <div class="skill-row"><span class="skill-cat">Otros</span><span class="skill-val">IA aplicada, RGPD básico, Google Workspace</span></div>
-  </div>
-</div>
-
-
-<!-- ══ IDIOMAS ══ -->
-<div class="section">
-  <h2 class="section-title">Idiomas</h2>
-  <div class="skills-grid">
-    <div class="skill-row"><span class="skill-cat">Español</span><span class="skill-val">Nativo</span></div>
-    <div class="skill-row"><span class="skill-cat">Inglés</span><span class="skill-val">Intermedio (B1) — lectura técnica avanzada</span></div>
-  </div>
-</div>
-
-
-<p class="cv-footer">Rosalee Lisbett Castro Toribio · rosalee.castrot@gmail.com · +34 698 98 02 39 · Valencia · Junio 2026</p>
-
-</body>
+    <p class="cv-foot">
+      Rosalee Lisbett Castro Toribio &nbsp;·&nbsp; rosalee.castrot@gmail.com
+      &nbsp;·&nbsp; Valencia, España &nbsp;·&nbsp; Junio 2026
+    </p>
+  </body>
 </html>
